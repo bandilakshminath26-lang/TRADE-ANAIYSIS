@@ -1,3 +1,4 @@
+
 # Real-Time Trading Signal Platform (WebSocket + XGBoost + LLM Sentiment + Real Market Data)
 
 This project is a **pro-level starter** for binary/options-style signal research with:
@@ -240,3 +241,6 @@ Output is line-by-line JSON showing:
 - explicit block reason
 
 This is a learning/analysis scaffold and not a production execution engine.
+
+# TRADE-ANAIYSIS
+
