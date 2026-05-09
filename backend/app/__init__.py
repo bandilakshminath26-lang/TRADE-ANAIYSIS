@@ -1,0 +1,2 @@
+"""Trading signal backend package."""
+

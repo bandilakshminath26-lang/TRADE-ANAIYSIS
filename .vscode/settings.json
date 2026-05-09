@@ -1,0 +1,9 @@
+{
+  "python.defaultInterpreterPath": "C:/Users/Lakshminath Bandi/AppData/Local/Programs/Python/Python314/python.exe",
+  "python.analysis.extraPaths": [
+    "./backend"
+  ],
+  "python.terminal.activateEnvironment": false,
+  "json.schemaDownload.enable": false
+}
+

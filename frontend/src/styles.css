@@ -1,0 +1,142 @@
+:root {
+  color-scheme: dark;
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  background: #0b1020;
+  color: #e9ecf1;
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(circle at top, #1a2545 0%, #0b1020 55%);
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.status {
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.status.connected { background: #153d2e; color: #6ef3be; }
+.status.connecting { background: #3d3515; color: #ffe28a; }
+.status.error, .status.disconnected { background: #3d1b1b; color: #ff9a9a; }
+
+.warning {
+  border-left: 4px solid #ffb44c;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.grid-4 {
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+}
+
+.card {
+  background: rgba(18, 26, 48, 0.85);
+  border: 1px solid #2d3b64;
+  border-radius: 14px;
+  padding: 16px;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.25);
+}
+
+.metric-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 0;
+  border-bottom: 1px dashed #2a3962;
+}
+
+.badge {
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.badge.call { background: #173f2f; color: #77f6c4; }
+.badge.put { background: #4a1e1e; color: #ff9c9c; }
+.badge.hold { background: #3a3316; color: #ffe28a; }
+
+.trend {
+  font-size: 28px;
+  font-weight: 800;
+}
+
+.trend.up { color: #7af7c8; }
+.trend.down { color: #ff9d9d; }
+
+.muted { color: #a8b1c8; }
+
+form {
+  display: grid;
+  gap: 10px;
+}
+
+label {
+  display: grid;
+  gap: 6px;
+  font-size: 14px;
+}
+
+input, textarea, select, button {
+  border-radius: 10px;
+  border: 1px solid #3a4a74;
+  background: #0f1730;
+  color: #ecf0f7;
+  padding: 10px;
+}
+
+button {
+  cursor: pointer;
+  font-weight: 700;
+  background: linear-gradient(135deg, #405fda, #6a4dde);
+  border: none;
+}
+
+.result {
+  margin-top: 12px;
+  padding: 10px;
+  border-radius: 10px;
+  background: #101a37;
+  border: 1px solid #2f467f;
+}
+
+.error {
+  margin-top: 14px;
+  color: #ff9d9d;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 12px;
+}
+
+.sparkline {
+  width: 100%;
+  height: 90px;
+  margin-top: 10px;
+  color: #7aa2ff;
+  background: #0d1631;
+  border-radius: 8px;
+}
+
